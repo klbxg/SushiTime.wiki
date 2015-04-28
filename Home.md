@@ -8,7 +8,8 @@ Three or more same tiles could be removed. The more tiles the higher score.
 ## Technical
 ### Scenes
 * Main Menu 
-* Gameplay
+* Gameplay1
+* Gameplay2
 
 ### Controls/Input
 * touch controls
@@ -49,4 +50,3 @@ Three or more same tiles could be removed. The more tiles the higher score.
 * Refine levels -- playtest even more often!!
 * Refine control scheme
 * Determine what other polish is needed
-
