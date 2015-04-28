@@ -25,7 +25,7 @@ Three or more same tiles could be removed. The more tiles the higher score.
 
 ## MVP Milestones
 
-### Week 1 (4/1 - 4/8/2015)- _finishing a playable build_
+### Week 1 (4/1 - 4/8/2015)
 * Main Menu
 * Game Play
 * Grid(main class)
