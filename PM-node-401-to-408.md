@@ -1,5 +1,5 @@
-Main Menu
-Game Play
-Grid(main class)
-Implement Grid class:  create and initilize all tiles when first enter the gameplay scene
-Creature initialization
+- Main Menu: buttons
+- Game Play: gameplay layer design, layout, and buttons
+- Grid(main class): design grid all functions 
+- Implement Grid class
+- Creature initialization: creature initializations, grid layout, try to avoid match-3 tiles when initialize
