@@ -1,4 +1,4 @@
--Implement Grid class
+- Implement Grid class
     - creature initialization: 
         avoid match-3 tiles in initialization
     - Swap detection: 
