@@ -1,0 +1,12 @@
+•	touch control:
+	implement touch begin to lock on a tile and add touch highlight effect of tiles
+	touch move to detect where to move to of the tiles use swap detect function to get all possible detect to make sure wether this can be moved to a particular way
+	touch end to stop highlight effect
+
+•	animations: 
+     add swap animations, add invalid swap animations, add remove animations, add falling animations, add new creature animations
+
+•	Work on particle effects
+	add particle effect when remove tiles
+
+•	Integrate analytics
